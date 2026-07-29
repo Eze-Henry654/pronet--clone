@@ -1,3 +1,9 @@
+## 🎬 Project Walkthrough
+
+[![Watch Demo Video](<img width="1256" height="698" alt="Image" src="https://github.com/user-attachments/assets/22513f77-8096-4650-a975-193ffae3fa08" />)[https://drive.google.com/file/d/1-JWGFqjB9Ty8AyS246hkRDyPydC3ZNHI/view?usp=drive_link]
+
+
+
 # ProNet — Professional Networking Clone
 
 A frontend-only clone of a professional networking platform (LinkedIn-style), built with React, TypeScript, Vite, Tailwind CSS, and React Router. Original branding — "ProNet" — to keep it a clean learning project separate from any real product's trademark.
