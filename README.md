@@ -1,6 +1,6 @@
 ## 🎬 Project Walkthrough
 
-[![Watch Demo Video] (https://github.com/user-attachments/assets/22513f77-8096-4650-a975-193ffae3fa08)] (https://drive.google.com/file/d/1-JWGFqjB9Ty8AyS246hkRDyPydC3ZNHI/view?usp=drive_link)
+[![Watch Demo Video] (https://github.com/user-attachments/assets/22513f77-8096-4650-a975-193ffae3fa08)](https://drive.google.com/file/d/1-JWGFqjB9Ty8AyS246hkRDyPydC3ZNHI/view?usp=drive_link)
 
 
 
