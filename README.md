@@ -48,8 +48,4 @@ src/
 - A backend — all data lives in `src/data/mockData.ts`
 - Real-time messaging/notifications
 
-## Suggested next steps
-1. Wire up `json-server` against `mockData.ts` the way you set up for ChopFast, and fetch it instead of importing directly.
-2. Add a mock login screen that swaps `currentUser`.
-3. Add pagination/infinite scroll to the feed.
-4. Deploy to Netlify.
+
